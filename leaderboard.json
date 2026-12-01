@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T14:40:10Z",
+  "generated_at_utc": "2026-12-01T15:40:40Z",
   "as_of_market_date": "2026-11-25",
   "round_id": "trading-v0-round-2",
   "round_name": "Round 2",
@@ -321,8 +321,8 @@
     {
       "name": "raam",
       "label": "round 2 \u00b7 entrant",
-      "equity": 98865.88,
-      "pnl": -1134.12,
+      "equity": 98865.89,
+      "pnl": -1134.11,
       "ret": -0.0113,
       "trades": 114,
       "days": 101,
@@ -728,8 +728,8 @@
     {
       "name": "aarya",
       "label": "round 2 \u00b7 entrant",
-      "equity": 89027.55,
-      "pnl": -10972.45,
+      "equity": 89027.54,
+      "pnl": -10972.46,
       "ret": -0.1097,
       "trades": 405,
       "days": 101,
