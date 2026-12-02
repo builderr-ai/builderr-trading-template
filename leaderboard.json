@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T20:43:09Z",
+  "generated_at_utc": "2026-12-02T14:46:46Z",
   "as_of_market_date": "2026-11-25",
   "round_id": "trading-v0-round-2",
   "round_name": "Round 2",
@@ -310,8 +310,8 @@
     {
       "name": "tanishq",
       "label": "round 2 \u00b7 entrant",
-      "equity": 98925.56,
-      "pnl": -1074.44,
+      "equity": 98925.55,
+      "pnl": -1074.45,
       "ret": -0.0107,
       "trades": 95,
       "days": 101,
@@ -321,8 +321,8 @@
     {
       "name": "raam",
       "label": "round 2 \u00b7 entrant",
-      "equity": 98865.89,
-      "pnl": -1134.11,
+      "equity": 98865.88,
+      "pnl": -1134.12,
       "ret": -0.0113,
       "trades": 114,
       "days": 101,
@@ -497,8 +497,8 @@
     {
       "name": "sham",
       "label": "round 2 \u00b7 entrant",
-      "equity": 96639.98,
-      "pnl": -3360.02,
+      "equity": 96639.99,
+      "pnl": -3360.01,
       "ret": -0.0336,
       "trades": 213,
       "days": 77,
@@ -717,8 +717,8 @@
     {
       "name": "siddu",
       "label": "round 2 \u00b7 entrant",
-      "equity": 89039.66,
-      "pnl": -10960.34,
+      "equity": 89039.65,
+      "pnl": -10960.35,
       "ret": -0.1096,
       "trades": 189,
       "days": 101,
@@ -812,8 +812,8 @@
     {
       "name": "aksham",
       "label": "round 2 \u00b7 entrant",
-      "equity": 82497.94,
-      "pnl": -17502.06,
+      "equity": 82497.93,
+      "pnl": -17502.07,
       "ret": -0.175,
       "trades": 201,
       "days": 101,
