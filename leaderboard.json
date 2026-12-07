@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T20:16:30Z",
+  "generated_at_utc": "2026-12-07T15:30:34Z",
   "as_of_market_date": "2026-11-25",
   "round_id": "trading-v0-round-2",
   "round_name": "Round 2",
@@ -189,8 +189,8 @@
     {
       "name": "rohan",
       "label": "round 2 \u00b7 entrant",
-      "equity": 101122.63,
-      "pnl": 1122.63,
+      "equity": 101122.64,
+      "pnl": 1122.64,
       "ret": 0.0112,
       "trades": 94,
       "days": 101,
