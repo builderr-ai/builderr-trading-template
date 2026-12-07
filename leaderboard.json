@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T19:32:44Z",
+  "generated_at_utc": "2026-12-07T20:33:15Z",
   "as_of_market_date": "2026-11-25",
   "round_id": "trading-v0-round-2",
   "round_name": "Round 2",
@@ -695,8 +695,8 @@
     {
       "name": "vishal",
       "label": "round 2 \u00b7 entrant",
-      "equity": 90462.64,
-      "pnl": -9537.36,
+      "equity": 90462.65,
+      "pnl": -9537.35,
       "ret": -0.0954,
       "trades": 244,
       "days": 91,
