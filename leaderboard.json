@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T15:57:43Z",
+  "generated_at_utc": "2026-12-09T16:58:12Z",
   "as_of_market_date": "2026-11-25",
   "round_id": "trading-v0-round-2",
   "round_name": "Round 2",
@@ -640,8 +640,8 @@
     {
       "name": "arnav",
       "label": "benchmark \u00b7 Round 1 winner",
-      "equity": 92490.85,
-      "pnl": -7509.15,
+      "equity": 92490.86,
+      "pnl": -7509.14,
       "ret": -0.0751,
       "trades": 131,
       "days": 101,
