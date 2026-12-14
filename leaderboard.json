@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T16:44:23Z",
+  "generated_at_utc": "2026-12-14T17:44:50Z",
   "as_of_market_date": "2026-11-25",
   "round_id": "trading-v0-round-2",
   "round_name": "Round 2",
@@ -717,8 +717,8 @@
     {
       "name": "siddu",
       "label": "round 2 \u00b7 entrant",
-      "equity": 89046.25,
-      "pnl": -10953.75,
+      "equity": 89046.26,
+      "pnl": -10953.74,
       "ret": -0.1095,
       "trades": 189,
       "days": 101,
