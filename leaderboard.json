@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T18:44:04Z",
+  "generated_at_utc": "2026-12-14T14:42:53Z",
   "as_of_market_date": "2026-11-25",
   "round_id": "trading-v0-round-2",
   "round_name": "Round 2",
@@ -473,17 +473,6 @@
       "as_of": "2026-11-25"
     },
     {
-      "name": "yuva",
-      "label": "round 2 \u00b7 entrant",
-      "equity": 96919.64,
-      "pnl": -3080.36,
-      "ret": -0.0308,
-      "trades": 88,
-      "days": 101,
-      "since": "2026-07-07",
-      "as_of": "2026-11-25"
-    },
-    {
       "name": "elamaran",
       "label": "round 2 \u00b7 entrant",
       "equity": 96881.66,
@@ -497,10 +486,10 @@
     {
       "name": "sham",
       "label": "round 2 \u00b7 entrant",
-      "equity": 96638.7,
-      "pnl": -3361.3,
+      "equity": 96638.69,
+      "pnl": -3361.31,
       "ret": -0.0336,
-      "trades": 215,
+      "trades": 213,
       "days": 77,
       "since": "2026-08-10",
       "as_of": "2026-11-25"
@@ -594,6 +583,17 @@
       "as_of": "2026-11-25"
     },
     {
+      "name": "yuva",
+      "label": "round 2 \u00b7 entrant",
+      "equity": 94365.92,
+      "pnl": -5634.08,
+      "ret": -0.0563,
+      "trades": 84,
+      "days": 101,
+      "since": "2026-07-07",
+      "as_of": "2026-11-25"
+    },
+    {
       "name": "ajai",
       "label": "round 2 \u00b7 entrant",
       "equity": 94150.83,
@@ -629,8 +629,8 @@
     {
       "name": "shyam",
       "label": "round 2 \u00b7 entrant",
-      "equity": 92638.0,
-      "pnl": -7362.0,
+      "equity": 92637.99,
+      "pnl": -7362.01,
       "ret": -0.0736,
       "trades": 68,
       "days": 101,
@@ -695,8 +695,8 @@
     {
       "name": "vishal",
       "label": "round 2 \u00b7 entrant",
-      "equity": 90462.64,
-      "pnl": -9537.36,
+      "equity": 90462.65,
+      "pnl": -9537.35,
       "ret": -0.0954,
       "trades": 244,
       "days": 91,
@@ -717,8 +717,8 @@
     {
       "name": "siddu",
       "label": "round 2 \u00b7 entrant",
-      "equity": 89046.25,
-      "pnl": -10953.75,
+      "equity": 89046.26,
+      "pnl": -10953.74,
       "ret": -0.1095,
       "trades": 189,
       "days": 101,
@@ -799,6 +799,17 @@
       "as_of": "2026-11-25"
     },
     {
+      "name": "aksham",
+      "label": "round 2 \u00b7 entrant",
+      "equity": 85123.66,
+      "pnl": -14876.34,
+      "ret": -0.1488,
+      "trades": 198,
+      "days": 101,
+      "since": "2026-07-07",
+      "as_of": "2026-11-25"
+    },
+    {
       "name": "brierwise",
       "label": "round 2 \u00b7 entrant",
       "equity": 83288.1,
@@ -807,17 +818,6 @@
       "trades": 24,
       "days": 20,
       "since": "2026-10-29",
-      "as_of": "2026-11-25"
-    },
-    {
-      "name": "aksham",
-      "label": "round 2 \u00b7 entrant",
-      "equity": 82850.61,
-      "pnl": -17149.39,
-      "ret": -0.1715,
-      "trades": 193,
-      "days": 101,
-      "since": "2026-07-07",
       "as_of": "2026-11-25"
     },
     {
