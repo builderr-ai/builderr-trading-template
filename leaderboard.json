@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T14:30:44Z",
+  "generated_at_utc": "2026-12-17T15:31:48Z",
   "as_of_market_date": "2026-11-25",
   "round_id": "trading-v0-round-2",
   "round_name": "Round 2",
@@ -684,8 +684,8 @@
     {
       "name": "arya",
       "label": "round 2 \u00b7 entrant",
-      "equity": 90464.17,
-      "pnl": -9535.83,
+      "equity": 90464.18,
+      "pnl": -9535.82,
       "ret": -0.0954,
       "trades": 146,
       "days": 69,
