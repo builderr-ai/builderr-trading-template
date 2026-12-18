@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T15:56:04Z",
+  "generated_at_utc": "2026-12-18T16:56:33Z",
   "as_of_market_date": "2026-11-25",
   "round_id": "trading-v0-round-2",
   "round_name": "Round 2",
@@ -321,8 +321,8 @@
     {
       "name": "raam",
       "label": "round 2 \u00b7 entrant",
-      "equity": 98864.83,
-      "pnl": -1135.17,
+      "equity": 98864.82,
+      "pnl": -1135.18,
       "ret": -0.0114,
       "trades": 114,
       "days": 101,
