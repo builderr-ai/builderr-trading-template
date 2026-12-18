@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T18:57:30Z",
+  "generated_at_utc": "2026-12-18T19:58:00Z",
   "as_of_market_date": "2026-11-25",
   "round_id": "trading-v0-round-2",
   "round_name": "Round 2",
@@ -497,8 +497,8 @@
     {
       "name": "sham",
       "label": "round 2 \u00b7 entrant",
-      "equity": 96771.51,
-      "pnl": -3228.49,
+      "equity": 96771.52,
+      "pnl": -3228.48,
       "ret": -0.0323,
       "trades": 212,
       "days": 77,
